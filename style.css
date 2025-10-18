@@ -1,0 +1,88 @@
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background :linear-gradient(to bottom, #031798, #103883, #1395db); 
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+    padding: 20px;
+    display: flex;
+    align-items: center; 
+    flex-direction: column; 
+}
+
+h1 {
+  color:antiquewhite;
+}
+
+#itemForm {
+  background-color: white;
+  padding: 30px;
+  width: 400px;
+  border-radius: 15px; 
+  box-shadow: 0px 0px 10px #ccc; 
+}
+
+#itemInput {
+  width: 100%;
+  padding: 10px;
+  box-sizing: border-box; 
+  border-width: 1px;
+  border-style: solid;
+  border-color: #cccccc;
+}
+
+#itemInput:focus {
+  outline: none; 
+  border-color: #007bff;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px; 
+  background-color: #0056b3;
+  color: white;
+  border-style: none; 
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #007bff;
+}
+
+#errorMessage {
+  color: red;
+  font-size: 12px;
+  display: block; 
+  height: 15px; 
+}
+
+#daftar {
+  width: 400px;
+  padding: 0;
+  margin-top: 20px;
+  list-style: none; 
+}
+
+#daftar li {
+  background: #f1f1f1;
+  color: #555;
+  padding: 12px;
+  margin-bottom: 8px;
+  border-radius: 4px;
+}
+
+.invalid {
+  border-color: red;
+}
+
+.valid {
+  border-color: green;
+}
